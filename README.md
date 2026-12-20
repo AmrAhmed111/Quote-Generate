@@ -1,26 +1,32 @@
-# Quote Generator
+# Quote generator
 
-A beautiful and interactive web application that generates random inspirational quotes with text-to-speech and copy functionality.
+A random quote generator: fetch a quote, read it aloud, copy it.
+
+**Demo:** https://amrahmed111.github.io/Quote-Generate/
 
 ## Features
 
-- **Random Quote Generation**: Get new inspirational quotes with a single click
-- **Text-to-Speech**: Listen to quotes using the speech functionality
-- **Copy to Clipboard**: Easily copy quotes to share with others
-- **Beautiful Design**: Clean and modern user interface with elegant typography
-- **Responsive Layout**: Works perfectly on all device sizes
-- **Visual Feedback**: Success message when quote is copied
-- **Author Attribution**: Display the author of each quote
+- Fetches a random quote and author from the Quotable API
+- Read aloud with the browser's `speechSynthesis`
+- Copy to clipboard with a short confirmation message
+- Loading state on the button while the request runs
+- Font Awesome icons
 
-## Technologies Used
+## Stack
 
-- **HTML5** - Semantic structure and accessibility
-- **CSS3** - Modern styling with flexbox and animations
-- **JavaScript** - Dynamic quote generation and interactive features
-- **Google Fonts** - Poppins and Open Sans typography
-- **Font Awesome** - Comprehensive icon library
-- **Web Speech API** - Text-to-speech functionality
-- **Clipboard API** - Copy to clipboard feature
+HTML, CSS and vanilla JavaScript (`index.html`, `style.css`, `vendor/js/main.js`). No build step.
 
-## 🚀 Demo
-https://amrahmed111.github.io/Quote-Generate/
+## Run locally
+
+```bash
+git clone https://github.com/AmrAhmed111/Quote-Generate.git
+cd Quote-Generate
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000`.
+
+## Next steps
+
+- Cache the last few quotes so the page still shows something if the API is down.
+- Handle the API error case instead of leaving the button in its loading state.
